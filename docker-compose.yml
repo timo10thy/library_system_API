@@ -1,0 +1,7 @@
+services:
+  library:
+    container_name: library_container
+    build: .
+    ports:
+      - "8000:8000"
+    
